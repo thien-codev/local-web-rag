@@ -1,0 +1,42 @@
+[
+  {
+    "query_id": "q01",
+    "query": "How does the Python interactive interpreter execute expressions?"
+  },
+  {
+    "query_id": "q02",
+    "query": "How do you create a Python list?"
+  },
+  {
+    "query_id": "q03",
+    "query": "How can you add and remove items from a Python list?"
+  },
+  {
+    "query_id": "q04",
+    "query": "How does Python list indexing and slicing work?"
+  },
+  {
+    "query_id": "q05",
+    "query": "What is the difference between mutable and immutable Python objects?"
+  },
+  {
+    "query_id": "q06",
+    "query": "How do Python strings support indexing and slicing?"
+  },
+  {
+    "query_id": "q07",
+    "query": "How can you concatenate Python strings?"
+  },
+  {
+    "query_id": "q08",
+    "query": "How do Python variables and assignment work?"
+  },
+  {
+    "query_id": "q09",
+    "query": "How do you use Python numbers and arithmetic operators?"
+  },
+  {
+    "query_id": "q10",
+    "query": "How do Python lists differ from tuples?"
+  }
+]

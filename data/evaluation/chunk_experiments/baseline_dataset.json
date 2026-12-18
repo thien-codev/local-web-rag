@@ -1,0 +1,31 @@
+{
+  "dataset_name": "python_docs_retrieval_baseline_v1",
+  "description": "Human-labeled retrieval benchmark for baseline chunk configuration",
+  "collection_name": "web_knowledge_500",
+  "queries": [
+    {
+      "id": "q1",
+      "query": "How does the Python interactive interpreter execute expressions and display results?",
+      "relevant_chunk_ids": [
+        "fee09a4f257ccff95aa875c6033ced2655121ac47d37e4673e30b6c1b127b410",
+        "837fdcbc949e33534dbbcca7ad890c71a748b59b6176a561316cbc6924d59007"
+      ]
+    },
+    {
+      "id": "q2",
+      "query": "How do you create and manipulate lists in Python?",
+      "relevant_chunk_ids": [
+        "1304f80e93ebb27899a40fbdc6d490a4ae23f7fb0f61df44b8e467a988bcd7b2",
+        "cc4182f6e52821ea7e8634858b14a306fc8d28abd012354d2969f8dfb147afce"
+      ]
+    },
+    {
+      "id": "q3",
+      "query": "How do you concatenate and index strings in Python?",
+      "relevant_chunk_ids": [
+        "871a793965dc794b522314f59ea353091ba7dfa3f3502f7292dd0b9ae8943611",
+        "50df5253984e5481a6f330bb36abb82e83e0ab6933006bb47b164e667b79b0cc"
+      ]
+    }
+  ]
+}

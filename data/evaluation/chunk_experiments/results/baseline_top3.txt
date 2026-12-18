@@ -1,0 +1,60 @@
+================================================================================
+RETRIEVAL EVALUATION
+================================================================================
+Dataset: python_docs_retrieval_baseline_v1
+Dataset path: data/evaluation/chunk_experiments/baseline_dataset.json
+Collection: web_knowledge_500
+Queries: 3
+Total indexed chunks: 8
+Top K: 3
+Max distance: None
+
+--------------------------------------------------------------------------------
+q1: How does the Python interactive interpreter execute expressions and display results?
+Relevant chunks: 2
+Retrieved chunks: 3
+  Rank 1 | Distance: 0.3148 | RELEVANT
+    Chunk ID: fee09a4f257ccff95aa875c6033ced2655121ac47d37e4673e30b6c1b127b410
+  Rank 2 | Distance: 0.3314 | NOT RELEVANT
+    Chunk ID: 681de9a8e107ce595655c8118842286882deebca17fc745cd3497469a9011779
+  Rank 3 | Distance: 0.3859 | NOT RELEVANT
+    Chunk ID: 871a793965dc794b522314f59ea353091ba7dfa3f3502f7292dd0b9ae8943611
+Precision@3: 0.3333
+Recall@3:    0.5000
+Reciprocal Rank:       1.0000
+
+--------------------------------------------------------------------------------
+q2: How do you create and manipulate lists in Python?
+Relevant chunks: 2
+Retrieved chunks: 3
+  Rank 1 | Distance: 0.2033 | RELEVANT
+    Chunk ID: 1304f80e93ebb27899a40fbdc6d490a4ae23f7fb0f61df44b8e467a988bcd7b2
+  Rank 2 | Distance: 0.2384 | RELEVANT
+    Chunk ID: cc4182f6e52821ea7e8634858b14a306fc8d28abd012354d2969f8dfb147afce
+  Rank 3 | Distance: 0.3156 | NOT RELEVANT
+    Chunk ID: 871a793965dc794b522314f59ea353091ba7dfa3f3502f7292dd0b9ae8943611
+Precision@3: 0.6667
+Recall@3:    1.0000
+Reciprocal Rank:       1.0000
+
+--------------------------------------------------------------------------------
+q3: How do you concatenate and index strings in Python?
+Relevant chunks: 2
+Retrieved chunks: 3
+  Rank 1 | Distance: 0.1923 | RELEVANT
+    Chunk ID: 871a793965dc794b522314f59ea353091ba7dfa3f3502f7292dd0b9ae8943611
+  Rank 2 | Distance: 0.2776 | RELEVANT
+    Chunk ID: 50df5253984e5481a6f330bb36abb82e83e0ab6933006bb47b164e667b79b0cc
+  Rank 3 | Distance: 0.2951 | NOT RELEVANT
+    Chunk ID: 1304f80e93ebb27899a40fbdc6d490a4ae23f7fb0f61df44b8e467a988bcd7b2
+Precision@3: 0.6667
+Recall@3:    1.0000
+Reciprocal Rank:       1.0000
+
+================================================================================
+OVERALL EVALUATION RESULTS
+================================================================================
+Precision@3: 0.5556
+Recall@3:    0.8333
+MRR:                   1.0000
+================================================================================

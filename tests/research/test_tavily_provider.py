@@ -1,0 +1,1 @@
+from app.research.interfaces.exceptions import SearchProviderError

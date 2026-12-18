@@ -1,0 +1,37 @@
+{
+  "dataset_name": "python_docs_retrieval_small_v1",
+  "description": "Human-labeled retrieval benchmark for small chunk configuration",
+  "collection_name": "web_knowledge_250",
+  "queries": [
+    {
+      "id": "q1",
+      "query": "How does the Python interactive interpreter execute expressions and display results?",
+      "relevant_chunk_ids": [
+        "04e37b85a3e30d4a51e2a4da098ce1dc712825aa2ca1f86d7da647c4f5b03076",
+        "a80f519d6bb9cbebff9077badd1724e0441381ae7c2e53bf1052008b8e9236a6",
+        "e5a11f7409208cb1c6d7bf56c5c5cbf8a7e3d45c299e30f48846a7366a55824d",
+        "a4a21e5f2bb172ced0d529173bfd69e8c632ba28d293db91cb0d6aad917255a6"
+      ]
+    },
+    {
+      "id": "q2",
+      "query": "How do you create and manipulate lists in Python?",
+      "relevant_chunk_ids": [
+        "132cb41b38d05654d6d2cfe8bb25c178f6088d5afdc84d0d27fc6ade8cdabfd0",
+        "af1900ad559773216fc689565a75f93b24ba4477c22e3f8ef7269fba5c19e53d",
+        "52fa6222ec1f7844be346d32c235847f23d8e72ecaef23638da52946c7a117f3",
+        "71a76432daebddfae4680bb472f4b51a20cf86a9b179a6c6389b4ae3415e89e2"
+      ]
+    },
+    {
+      "id": "q3",
+      "query": "How do you concatenate and index strings in Python?",
+      "relevant_chunk_ids": [
+        "659a0960d639418a6d6419ed7a34162e9bee290a2d6ba8033f5cd3cd8b2cba5a",
+        "24b7c6e6142bb7299bca09c1e575e06259a731db0d09a7b957e031baa8ca4863",
+        "f1a6fbb74bd8f0f43de57c04d7891431d5d146061d011db21731dd21b7c3f1bd",
+        "5036c538d69c201d31427576018ead99722f4fd492592d44dea63da39843dd0d"
+      ]
+    }
+  ]
+}
